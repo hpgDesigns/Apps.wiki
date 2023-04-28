@@ -54,8 +54,16 @@ From left to right......
 
 ### The File Menu
 ![File Menu](https://github.com/hpgDesigns/Apps/blob/main/LinEditor_screenshots/resized/File_menu_resize.png)
- * New      -> creates a new document
- * Open     -> open a document
- * Save     -> save document as a plain text file
- * Save As  -> save document as a markdown file
+ * New       -> creates a new document
+ * Open      -> open a document
+ * Save      -> save document as a plain text file
+ * Save As   -> save document as a markdown file
  * Export As -> saves document as a HTML, Rich Text, or PDF
+ * Print     -> prints the document to a connected print or to a file as a PDF
+ * Exit      -> exits the application.
+
+***
+### The Edit Menu
+![File Menu](https://github.com/hpgDesigns/Apps/blob/main/LinEditor_screenshots/resized/Edit_menu_resize.png)
+
+
