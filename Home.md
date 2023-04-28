@@ -1,5 +1,5 @@
 # Welcome to the LinEditor wiki!
-![Sample Doc](/home/hughieg/Pictures/Screenshots/LinEditor/)
+![Sample Doc](https://github.com/hpgDesigns/Apps/blob/main/LinEditor_screenshots/resized/sample_doc_resize.png)
 
 
 
