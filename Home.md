@@ -49,3 +49,13 @@ From left to right......
  * align the text to the right margin
  * justify the text as equal as possible
 ***
+
+## The Menu Actions
+
+### The File Menu
+![File Menu](https://github.com/hpgDesigns/Apps/blob/main/LinEditor_screenshots/resized/File_menu_resize.png)
+ * New      -> creates a new document
+ * Open     -> open a document
+ * Save     -> save document as a plain text file
+ * Save As  -> save document as a markdown file
+ * Export As -> saves document as a HTML, Rich Text, or PDF
