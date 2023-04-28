@@ -7,13 +7,13 @@
 
 # Contents
 
-The Menu Bar
+### The Menu Bar
 
 ![The Menu bar](https://github.com/hpgDesigns/Apps/blob/main/LinEditor_screenshots/menu_bar.png)
 
 Here you have all the actions of the App. 
 ***
-The Icon Bar
+### The Icon Bar
 
 ![The Icon Bar](https://github.com/hpgDesigns/Apps/blob/main/LinEditor_screenshots/resized/icon_toolbar_resize.png)
 
